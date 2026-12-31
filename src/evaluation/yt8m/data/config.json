@@ -1,0 +1,7 @@
+{
+  "k": 20,
+  "warmup_k": 20,
+  "cohort_size": 20,
+  "tau": 4,
+  "verifier_cost": 24.1
+}

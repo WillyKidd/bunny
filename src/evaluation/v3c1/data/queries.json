@@ -1,0 +1,510 @@
+{
+  "warmup": [
+    {
+      "id": 705,
+      "text": "a cloth hanging on a rack, hanger, or line",
+      "query_alternatives": [
+        "a piece of fabric hanging from a rack, hanger, or clothesline",
+        "cloth suspended on a rack, hanger, or line"
+      ],
+      "cache_key": "cloth_hanging_on_rack_hanger_or_line"
+    },
+    {
+      "id": 630,
+      "text": "a man and a woman hugging each other",
+      "query_alternatives": [
+        "a man and a woman embracing each other",
+        "a male person and a female person holding each other in a hug"
+      ],
+      "cache_key": "man_and_woman_hugging"
+    },
+    {
+      "id": 762,
+      "text": "a map seen on a wall indoors",
+      "query_alternatives": [
+        "inside a room, a map displayed on a wall",
+        "an indoor wall with a map mounted or hanging on it"
+      ],
+      "cache_key": "map_on_wall_indoors"
+    },
+    {
+      "id": 603,
+      "text": "people hiking",
+      "query_alternatives": [
+        "multiple people walking on a hike",
+        "a group of hikers traveling on foot"
+      ],
+      "cache_key": "people_hiking"
+    },
+    {
+      "id": 714,
+      "text": "two or more people in a room with a fireplace",
+      "query_alternatives": [
+        "at least two people together inside a room containing a fireplace",
+        "a room with a fireplace and two or more people in it"
+      ],
+      "cache_key": "people_in_room_with_fireplace"
+    },
+    {
+      "id": 627,
+      "text": "a person holding a tool and cutting something",
+      "query_alternatives": [
+        "a person using a hand-held tool to cut an object or material",
+        "someone cutting something while holding the cutting tool"
+      ],
+      "cache_key": "person_holding_tool_cutting"
+    },
+    {
+      "id": 668,
+      "text": "a person wearing an apron indoors",
+      "query_alternatives": [
+        "a person inside while wearing an apron",
+        "an apron worn by someone indoors"
+      ],
+      "cache_key": "person_wearing_apron_indoors"
+    },
+    {
+      "id": 752,
+      "text": "a rainy day outdoors",
+      "query_alternatives": [
+        "an outdoor scene while rain is falling",
+        "rainy weather visible outside during the day"
+      ],
+      "cache_key": "rainy_day_outdoors"
+    }
+  ],
+  "evaluation": [
+    {
+      "id": 665,
+      "text": "an adult wearing a backpack and walking on a sidewalk",
+      "query_alternatives": [
+        "an adult walking along a sidewalk while wearing a backpack",
+        "a backpack-wearing adult walking on a sidewalk"
+      ],
+      "cache_key": "adult_wearing_backpack_walking_sidewalk"
+    },
+    {
+      "id": 765,
+      "text": "an adult wrapped in a blanket",
+      "query_alternatives": [
+        "a blanket wrapped around an adult",
+        "an adult covered and wrapped with a blanket"
+      ],
+      "cache_key": "adult_wrapped_in_blanket"
+    },
+    {
+      "id": 641,
+      "text": "an aerial view of buildings near water in the daytime",
+      "query_alternatives": [
+        "a daytime aerial view showing buildings beside a body of water",
+        "buildings next to water seen from above in daylight"
+      ],
+      "cache_key": "aerial_buildings_near_water_daytime"
+    },
+    {
+      "id": 619,
+      "text": "one or more art pieces on a wall",
+      "query_alternatives": [
+        "one or more artworks displayed on a wall",
+        "a wall with at least one piece of art mounted or hanging on it"
+      ],
+      "cache_key": "art_pieces_on_wall"
+    },
+    {
+      "id": 638,
+      "text": "one or more birds in a tree",
+      "query_alternatives": [
+        "one or more birds visible in a tree",
+        "a bird or multiple birds among the branches of a tree"
+      ],
+      "cache_key": "birds_in_tree"
+    },
+    {
+      "id": 717,
+      "text": "black bird on a dry area",
+      "query_alternatives": [
+        "a black bird on dry bare ground",
+        "a black bird located on a dry dirt, sand, or rocky area"
+      ],
+      "cache_key": "black_bird_on_dry_area"
+    },
+    {
+      "id": 742,
+      "text": "a child climbing an object outdoors",
+      "query_alternatives": [
+        "a child outside climbing onto or up an object",
+        "outdoors, a child ascending an object"
+      ],
+      "cache_key": "child_climbs_object_outdoors"
+    },
+    {
+      "id": 664,
+      "text": "a city street where the ground is covered by snow",
+      "query_alternatives": [
+        "a snowy city street with snow covering the ground",
+        "an urban street whose ground is covered in snow"
+      ],
+      "cache_key": "city_street_covered_by_snow"
+    },
+    {
+      "id": 720,
+      "text": "a clock on a wall in a room",
+      "query_alternatives": [
+        "a wall-mounted clock visible inside a room",
+        "an indoor room with a clock hanging on the wall"
+      ],
+      "cache_key": "clock_on_wall_in_room"
+    },
+    {
+      "id": 703,
+      "text": "a construction site",
+      "query_alternatives": [
+        "an active or unfinished building construction area",
+        "a site where construction work is taking place"
+      ],
+      "cache_key": "construction_site"
+    },
+    {
+      "id": 618,
+      "text": "a coral reef underwater",
+      "query_alternatives": [
+        "an underwater coral reef",
+        "coral reef formations beneath the water"
+      ],
+      "cache_key": "coral_reef_underwater"
+    },
+    {
+      "id": 675,
+      "text": "two or more ducks swimming in a pond",
+      "query_alternatives": [
+        "at least two ducks moving through the water in a pond",
+        "multiple ducks swimming together on pond water"
+      ],
+      "cache_key": "ducks_swimming_in_pond"
+    },
+    {
+      "id": 596,
+      "text": "fishermen fishing on a boat",
+      "query_alternatives": [
+        "people fishing from a boat",
+        "fishermen using fishing gear while aboard a boat"
+      ],
+      "cache_key": "fishermen_fishing_on_boat"
+    },
+    {
+      "id": 733,
+      "text": "a golf course",
+      "query_alternatives": [
+        "the fairways and greens of a golf course",
+        "an outdoor golf course landscape"
+      ],
+      "cache_key": "golf_course"
+    },
+    {
+      "id": 653,
+      "text": "a group of people clapping",
+      "query_alternatives": [
+        "multiple people clapping together as a group",
+        "a group of people applauding with their hands"
+      ],
+      "cache_key": "group_of_people_clapping"
+    },
+    {
+      "id": 719,
+      "text": "a piece of heavy farm equipment or machine seen outdoors",
+      "query_alternatives": [
+        "large agricultural machinery outdoors",
+        "a heavy farming machine outside"
+      ],
+      "cache_key": "heavy_farm_equipment_outdoors"
+    },
+    {
+      "id": 659,
+      "text": "an inside view of a church",
+      "query_alternatives": [
+        "the interior of a church",
+        "a church viewed from inside the building"
+      ],
+      "cache_key": "inside_view_of_church"
+    },
+    {
+      "id": 748,
+      "text": "a man carrying a bag on one shoulder, excluding backpacks",
+      "query_alternatives": [
+        "a man carrying a shoulder bag that is not a backpack",
+        "a non-backpack bag hanging from one shoulder of a man"
+      ],
+      "cache_key": "man_carrying_shoulder_bag"
+    },
+    {
+      "id": 760,
+      "text": "a man inside a workshop",
+      "query_alternatives": [
+        "a man in the interior of a workshop",
+        "a workshop interior with a man present"
+      ],
+      "cache_key": "man_inside_workshop"
+    },
+    {
+      "id": 746,
+      "text": "a man riding a scooter",
+      "query_alternatives": [
+        "a male person traveling on a scooter",
+        "a man standing or seated on and operating a scooter"
+      ],
+      "cache_key": "man_riding_scooter"
+    },
+    {
+      "id": 731,
+      "text": "a man seen with a baby",
+      "query_alternatives": [
+        "a man together with an infant",
+        "a male adult accompanied by or holding a baby"
+      ],
+      "cache_key": "man_seen_with_baby"
+    },
+    {
+      "id": 609,
+      "text": "people walking across, not down, a street in a city",
+      "query_alternatives": [
+        "multiple pedestrians crossing from one side of a city street to the other",
+        "people walking across an urban roadway"
+      ],
+      "cache_key": "people_crossing_city_street"
+    },
+    {
+      "id": 594,
+      "text": "people doing yoga",
+      "query_alternatives": [
+        "multiple people practicing yoga",
+        "a group of people performing yoga poses"
+      ],
+      "cache_key": "people_doing_yoga"
+    },
+    {
+      "id": 739,
+      "text": "two or more people in front of a chain link fence",
+      "query_alternatives": [
+        "at least two people standing or moving in front of a chain-link fence",
+        "a chain-link fence behind two or more visible people"
+      ],
+      "cache_key": "people_in_front_of_chain_link_fence"
+    },
+    {
+      "id": 759,
+      "text": "people inside an airport terminal",
+      "query_alternatives": [
+        "multiple people in the interior of an airport terminal",
+        "people located inside an airport passenger terminal"
+      ],
+      "cache_key": "people_inside_airport_terminal"
+    },
+    {
+      "id": 723,
+      "text": "a person biking through a path in a forest",
+      "query_alternatives": [
+        "a cyclist riding along a trail through a forest",
+        "a person on a bicycle traveling on a wooded path"
+      ],
+      "cache_key": "person_biking_forest_path"
+    },
+    {
+      "id": 591,
+      "text": "a person holding an opened umbrella outdoors",
+      "query_alternatives": [
+        "outdoors, a person carrying an open umbrella",
+        "someone outside holding an umbrella that is open"
+      ],
+      "cache_key": "person_holding_open_umbrella_outdoors"
+    },
+    {
+      "id": 667,
+      "text": "a person looking at themselves in a mirror",
+      "query_alternatives": [
+        "a person viewing their own reflection in a mirror",
+        "someone facing a mirror and looking at themselves"
+      ],
+      "cache_key": "person_looking_in_mirror"
+    },
+    {
+      "id": 707,
+      "text": "person mixing ingredients in a bowl or cup",
+      "query_alternatives": [
+        "a person mixing ingredients inside a bowl or cup",
+        "someone stirring or mixing ingredients in a bowl or cup"
+      ],
+      "cache_key": "person_mixing_ingredients_in_bowl_or_cup"
+    },
+    {
+      "id": 736,
+      "text": "a person opening a door and entering a location",
+      "query_alternatives": [
+        "someone opens a door and then goes through the doorway",
+        "a person entering a place after opening its door"
+      ],
+      "cache_key": "person_opens_door_and_enters"
+    },
+    {
+      "id": 642,
+      "text": "a person paddling a kayak in the water",
+      "query_alternatives": [
+        "a person in a kayak using a paddle on the water",
+        "a kayaker paddling across the water"
+      ],
+      "cache_key": "person_paddling_kayak"
+    },
+    {
+      "id": 670,
+      "text": "a person painting on a canvas",
+      "query_alternatives": [
+        "a person applying paint to a canvas",
+        "someone creating a painting on a canvas"
+      ],
+      "cache_key": "person_painting_on_canvas"
+    },
+    {
+      "id": 767,
+      "text": "person reading a book or paper outdoors",
+      "query_alternatives": [
+        "a person outside reading a book or paper",
+        "someone outdoors reading from a book or sheet of paper"
+      ],
+      "cache_key": "person_reading_book_or_paper_outdoors"
+    },
+    {
+      "id": 605,
+      "text": "a person skateboarding",
+      "query_alternatives": [
+        "a person riding a skateboard",
+        "someone moving on a skateboard"
+      ],
+      "cache_key": "person_skateboarding"
+    },
+    {
+      "id": 744,
+      "text": "person taking a picture using a cell phone camera",
+      "query_alternatives": [
+        "a person photographing something with a mobile phone",
+        "someone using a smartphone camera to take a photo"
+      ],
+      "cache_key": "person_taking_picture_using_cell_phone_camera"
+    },
+    {
+      "id": 672,
+      "text": "a person wearing a cap backwards",
+      "query_alternatives": [
+        "a person with a cap worn backward",
+        "someone wearing a cap with its brim facing backward"
+      ],
+      "cache_key": "person_wearing_cap_backwards"
+    },
+    {
+      "id": 749,
+      "text": "a person wearing any kind of face or head mask",
+      "query_alternatives": [
+        "a person wearing a mask on the face or head",
+        "any type of face mask or head mask being worn by a person"
+      ],
+      "cache_key": "person_wearing_face_or_head_mask"
+    },
+    {
+      "id": 755,
+      "text": "a person wiping themselves or an object with a hand or another object",
+      "query_alternatives": [
+        "someone wiping their body or an object using a bare hand or another item",
+        "a person cleaning or drying themselves or an object by wiping it"
+      ],
+      "cache_key": "person_wiping_self_or_object"
+    },
+    {
+      "id": 654,
+      "text": "one or more persons exercising in a gym",
+      "query_alternatives": [
+        "at least one person working out inside a gym",
+        "one or more people performing exercise in a gym setting"
+      ],
+      "cache_key": "persons_exercising_in_gym"
+    },
+    {
+      "id": 734,
+      "text": "a recording studio",
+      "query_alternatives": [
+        "the inside of an audio recording studio",
+        "a studio space used for recording sound or music"
+      ],
+      "cache_key": "recording_studio"
+    },
+    {
+      "id": 741,
+      "text": "a red or blue scarf around someone's neck",
+      "query_alternatives": [
+        "a person wearing a red or blue scarf around the neck",
+        "a red or blue scarf wrapped around a person's neck"
+      ],
+      "cache_key": "red_or_blue_scarf_around_neck"
+    },
+    {
+      "id": 763,
+      "text": "at least two persons in a hallway are seen walking",
+      "query_alternatives": [
+        "two or more people walking in a hallway",
+        "at least two people walking through a corridor"
+      ],
+      "cache_key": "two_persons_walking_hallway"
+    },
+    {
+      "id": 769,
+      "text": "two persons with coffee cups or mugs indoors",
+      "query_alternatives": [
+        "two or more people indoors with coffee cups or mugs visible with them",
+        "at least two people inside together with coffee cups or mugs"
+      ],
+      "cache_key": "two_persons_with_coffee_cups_indoors"
+    },
+    {
+      "id": 747,
+      "text": "two persons working together on laptops indoors",
+      "query_alternatives": [
+        "at least two people working together on laptops inside a room",
+        "two people indoors using laptops while working together"
+      ],
+      "cache_key": "two_persons_working_on_laptops_together_indoors"
+    },
+    {
+      "id": 770,
+      "text": "two women together wearing hats, excluding caps, outdoors",
+      "query_alternatives": [
+        "two women together outdoors, each wearing a hat that is not a cap",
+        "a pair of women outside wearing hats, excluding caps"
+      ],
+      "cache_key": "two_women_wearing_hats_outdoors"
+    },
+    {
+      "id": 758,
+      "text": "a woman wearing a floral top or dress",
+      "query_alternatives": [
+        "a woman wearing a flower-patterned top or dress",
+        "a woman dressed in a floral top or floral dress"
+      ],
+      "cache_key": "woman_floral_top_or_dress"
+    },
+    {
+      "id": 614,
+      "text": "a woman riding or holding a bike outdoors",
+      "query_alternatives": [
+        "a woman outdoors either riding a bicycle or holding one",
+        "outdoors, a woman riding a bike or standing while holding a bike"
+      ],
+      "cache_key": "woman_riding_or_holding_bike_outdoors"
+    },
+    {
+      "id": 646,
+      "text": "a woman sitting on the floor",
+      "query_alternatives": [
+        "a woman seated directly on a floor surface",
+        "a female person sitting down on the floor"
+      ],
+      "cache_key": "woman_sitting_on_floor"
+    }
+  ]
+}

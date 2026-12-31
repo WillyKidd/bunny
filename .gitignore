@@ -1,0 +1,10 @@
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+/data/
+/src/evaluation/yt8m/data/calibration.json
+/src/evaluation/yt8m/data/results/
+/src/evaluation/yt8m/data/timings/
